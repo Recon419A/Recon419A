@@ -8,8 +8,8 @@ research direction on their own.
 
 - **[Synth](https://github.com/Recon419A/synth)** — LLM-driven
   neuroevolution research. Six research streams run under university-style
-  mentor guidance; 99.7% training-set accuracy on MNIST with ~17% of a
-  dense network's parameters. Markdown lab notebooks were its only
+  mentor guidance; 96.4% MNIST test accuracy (99.7% on training data) with
+  ~17% of a dense network's parameters. Markdown lab notebooks were its only
   cross-session memory (an observation from one project, not a comparison
   with RAG or other memory systems).
   [Writeup](https://recon419a.github.io/synth/).
